@@ -7,10 +7,12 @@ Writes the late excuse to entry.txt in the output directory
 import os
 from pathlib import Path
 
-ENTRY_TEXT = (
-    "I'm late because my keys hid in yesterday's coat, which was hanging "
-    "exactly where I swore I would never put it again."
+CAUSE = "I'm late because my keys hid in yesterday's coat, "
+DETAIL = (
+    "which was hanging exactly where I swore "
+    "I would never put it again."
 )
+ENTRY_TEXT = CAUSE + DETAIL
 
 
 def main() -> None:
